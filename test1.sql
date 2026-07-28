@@ -1,3 +1,4 @@
 select * 
 from orders
-where status='active'
+where status='cancelled' 
+ and country='SK'
